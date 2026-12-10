@@ -7,7 +7,7 @@
 // paste the deployment URL here in place of the placeholder below.
 // Until then the form deliberately shows its error panel rather than
 // pretending to send.
-const CONTACT_FORM_ENDPOINT = "PASTE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const CONTACT_FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbx0yyZovVybcBmotaOQAxxB3mUCMjaE1oKUYxPpmzpy59nLUYqbaKaShBp1XJRDNFcEsQ/exec";
 
 (function () {
   // Mobile nav toggle
